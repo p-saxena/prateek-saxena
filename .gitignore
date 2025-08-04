@@ -1,0 +1,9 @@
+e2e-tests/node_modules
+.idea
+e2e-tests/screenshots
+api-tests/mochawesome-report
+api-tests/node_modules
+e2e-tests/allure-report
+e2e-tests/allure-results
+e2e-tests/.DS_Store
+.DS_Store

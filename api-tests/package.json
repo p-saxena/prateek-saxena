@@ -1,0 +1,22 @@
+{
+  "name": "api-tests",
+  "version": "1.0.0",
+  "description": "API tests for Swagger Petstore",
+  "type": "module",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "mocha test/*.spec.js --reporter mochawesome --reporter-options reportDir=mochawesome-report,reportFilename=report,quiet=true",
+    "docker:test": "docker compose up --abort-on-container-exit --build"
+  },
+  "author": "Prateek Saxena",
+  "license": "ISC",
+  "devDependencies": {
+    "chai": "^5.2.1",
+    "dotenv": "^17.2.1",
+    "mocha": "^11.7.1",
+    "mochawesome": "^7.1.3",
+    "wait-on": "^8.0.4"
+  }
+}

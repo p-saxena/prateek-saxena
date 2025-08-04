@@ -1,0 +1,7 @@
+{
+  "newPetTemplate": {
+    "name": "TestPet",
+    "status": "available"
+  },
+  "updatedStatus": "sold"
+}

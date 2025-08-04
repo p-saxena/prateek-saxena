@@ -1,0 +1,17 @@
+services:
+  petstore-api:
+    image: swaggerapi/petstore3:unstable
+    container_name: petstore-api
+    ports:
+      - "8080:8080"
+
+  api-tests:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    environment:
+      - BASE_URL=http://petstore-api:8080/api/v3
+    depends_on:
+      - petstore-api
+    volumes:
+      - ./mochawesome-report:/usr/src/app/mochawesome-report
